@@ -1,5 +1,8 @@
 # SmartStorage
 
+
+<img width="1068" height="526" alt="image" src="https://github.com/user-attachments/assets/5be32620-3bf7-4ad1-b23a-0ae23062afa4" />
+
 MINHA DESPENSA — VERSÃO LOCAL 1.0
 
 COMO ABRIR
